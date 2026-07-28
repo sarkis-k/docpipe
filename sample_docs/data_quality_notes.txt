@@ -1,0 +1,7 @@
+Notes on data quality in claims processing.
+
+Customer claims arrive as free text with inconsistent terminology. The same defect may be described as "engine knocking", "rod noise", or "bottom end noise" depending on the reporter.
+
+Classification systems must normalize this vocabulary before triage. A missed classification in a safety context means a reportable defect stays unreported, which carries regulatory risk.
+
+Sampled auditing is a practical middle ground between full manual review (expensive) and blind trust in automation (dangerous). Review a statistically meaningful sample every cycle and track accuracy over time.
